@@ -9,7 +9,9 @@ Next.js 15 + TypeScript project for PakiShip flows (Home, Login, Signup).
 
 ## Run Locally
 
-From project root (`c:\Users\Jed\Team-Pearl`):
+### Frontend
+
+From project root (runs the frontend in `frontend/`):
 
 ```powershell
 npm.cmd install
@@ -17,6 +19,22 @@ npm.cmd run dev
 ```
 
 Open the URL shown in terminal (usually `http://localhost:3000`).
+
+### Backend
+
+From `backend/`:
+
+```powershell
+npm.cmd install
+npm.cmd run dev
+```
+
+The backend listens on `http://localhost:4000`.
+
+### Env
+
+- Frontend: copy `frontend.env.example` to `.env.local` and set `NEXT_PUBLIC_BACKEND_URL`.
+- Backend: copy `backend/env.example` to `backend/.env.local` and set Supabase keys.
 
 ## Scripts
 
@@ -26,6 +44,8 @@ npm run build
 npm run start
 npm run lint
 ```
+
+Backend scripts live in `backend/package.json`.
 
 ## Routes
 
